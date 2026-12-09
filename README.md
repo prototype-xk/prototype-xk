@@ -2,16 +2,11 @@
 
 <img src="assets/titre.svg" width="840" alt="prototype_xk">
 
-<p><b>Crée des moteurs de jeux vidéo</b><br>
-Gaming Campus · 2026/2027</p>
-
-<p><b>En ce moment</b><br>
-Une calculatrice en assembleur<br>
-Un moteur de jeu : rendu, moteur et templates de jeux séparés</p>
+<img src="assets/about.svg" width="840" alt="I build video game engines. Gaming Campus 2026/2027. Building: a game engine with renderer and engine kept apart, and game templates. Learning: an assembly calculator.">
 
 <br>
 
-<img src="assets/langages.svg" alt="C++ et Claude (acquis), HTML, CSS et PHP (les bases), assembleur (en apprentissage)">
+<img src="assets/langages.svg" alt="C++ and Claude (comfortable), HTML, CSS and PHP (basics), assembly (learning)">
 
 <br><br>
 
@@ -26,18 +21,18 @@ Un moteur de jeu : rendu, moteur et templates de jeux séparés</p>
 
 <br><br>
 
-<img src="profile/stats.svg" height="170" alt="Statistiques GitHub">
-<img src="https://streak-stats.demolab.com?user=prototype-xk&theme=tokyonight&hide_border=true" height="170" alt="Série de contributions">
+<img src="profile/stats.svg" height="170" alt="GitHub stats">
+<img src="https://streak-stats.demolab.com?user=prototype-xk&theme=tokyonight&hide_border=true" height="170" alt="Contribution streak">
 
 <br><br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/snake-dark.svg">
-  <img src="profile/snake.svg" alt="Serpent qui mange le graphe des contributions">
+  <img src="profile/snake.svg" alt="Snake eating the contribution graph">
 </picture>
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=prototype-xk&style=flat-square&color=5865F2&label=visites" alt="Nombre de visites">
+<img src="https://komarev.com/ghpvc/?username=prototype-xk&style=flat-square&color=5865F2&label=visits" alt="Visit count">
 
 </div>
