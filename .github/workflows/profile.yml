@@ -32,8 +32,8 @@ jobs:
 
       - name: Commit
         run: |
-          git config user.name "prototype-xk"
-          git config user.email "235352237+prototype-xk@users.noreply.github.com"
+          git config user.name "profile-cards"
+          git config user.email "profile-cards@localhost.invalid"
           git add profile/*.svg
           git commit -m "Update profile cards" || exit 0
           git push
